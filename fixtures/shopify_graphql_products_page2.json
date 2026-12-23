@@ -1,0 +1,40 @@
+{
+  "data": {
+    "products": {
+      "pageInfo": { "hasNextPage": false, "endCursor": null },
+      "edges": [
+        {
+          "node": {
+            "id": "gid://shopify/Product/8200",
+            "title": "Enamel Mug",
+            "handle": "enamel-mug",
+            "productType": "",
+            "vendor": "Nile Goods",
+            "status": "DRAFT",
+            "descriptionHtml": "<p>Camp mug.</p>",
+            "tags": [],
+            "updatedAt": "2026-12-11T10:00:00+02:00",
+            "options": [{ "name": "Title", "values": ["Default Title"] }],
+            "variants": {
+              "edges": [
+                {
+                  "node": {
+                    "id": "gid://shopify/ProductVariant/92001",
+                    "sku": "MUG-01",
+                    "title": "Default Title",
+                    "price": "199.00",
+                    "barcode": "",
+                    "inventoryQuantity": 3,
+                    "weight": 400,
+                    "weightUnit": "GRAMS",
+                    "selectedOptions": [{ "name": "Title", "value": "Default Title" }]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

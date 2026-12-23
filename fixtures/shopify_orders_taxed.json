@@ -1,0 +1,53 @@
+{
+  "orders": [
+    {
+      "id": 5101,
+      "name": "#1010",
+      "order_number": 1010,
+      "email": "sara@example.com",
+      "created_at": "2026-12-05T14:20:00+02:00",
+      "currency": "EGP",
+      "subtotal_price": "697.00",
+      "total_price": "807.00",
+      "total_discounts": "0.00",
+      "total_tax": "60.00",
+      "taxes_included": false,
+      "total_shipping_price_set": { "shop_money": { "amount": "50.00", "currency_code": "EGP" } },
+      "note": "",
+      "financial_status": "paid",
+      "customer": { "id": 7010, "first_name": "Sara", "last_name": "Adel", "email": "sara@example.com" },
+      "line_items": [
+        {
+          "id": 61001,
+          "title": "Organic Cotton T-Shirt",
+          "name": "Organic Cotton T-Shirt - Black / M",
+          "sku": "TSHIRT-BLK-M",
+          "quantity": 2,
+          "price": "249.00",
+          "tax_lines": [{ "title": "VAT", "rate": 0.14, "price": "50.00" }]
+        },
+        {
+          "id": 61002,
+          "title": "Enamel Mug",
+          "name": "Enamel Mug",
+          "sku": "MUG-01",
+          "quantity": 1,
+          "price": "199.00",
+          "tax_lines": []
+        }
+      ],
+      "shipping_lines": [
+        {
+          "id": 4101,
+          "title": "Standard delivery",
+          "price": "50.00",
+          "tax_lines": [{ "title": "Shipping tax", "rate": 0.2, "price": "10.00" }]
+        }
+      ],
+      "tax_lines": [
+        { "title": "VAT", "rate": 0.14, "price": "50.00" },
+        { "title": "Shipping tax", "rate": 0.2, "price": "10.00" }
+      ]
+    }
+  ]
+}

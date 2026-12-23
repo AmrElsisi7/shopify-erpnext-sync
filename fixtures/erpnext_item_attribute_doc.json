@@ -1,0 +1,10 @@
+{
+  "data": {
+    "name": "Color",
+    "attribute_name": "Color",
+    "item_attribute_values": [
+      { "attribute_value": "Black", "abbr": "BLA" },
+      { "attribute_value": "White", "abbr": "WHI" }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "data": {
+    "orders": {
+      "pageInfo": { "hasNextPage": false, "endCursor": null },
+      "edges": [
+        {
+          "node": {
+            "id": "gid://shopify/Order/5101",
+            "name": "#1010",
+            "orderNumber": 1010,
+            "email": "sara@example.com",
+            "createdAt": "2026-12-05T14:20:00+02:00",
+            "currencyCode": "EGP",
+            "note": "",
+            "taxesIncluded": false,
+            "displayFinancialStatus": "PAID",
+            "totalPriceSet": { "shopMoney": { "amount": "807.00", "currencyCode": "EGP" } },
+            "subtotalPriceSet": { "shopMoney": { "amount": "697.00" } },
+            "totalDiscountsSet": { "shopMoney": { "amount": "0.00" } },
+            "totalTaxSet": { "shopMoney": { "amount": "60.00" } },
+            "customer": {
+              "id": "gid://shopify/Customer/7010",
+              "firstName": "Sara",
+              "lastName": "Adel",
+              "email": "sara@example.com"
+            },
+            "taxLines": [
+              { "title": "VAT", "rate": 0.14, "priceSet": { "shopMoney": { "amount": "50.00" } } },
+              { "title": "Shipping tax", "rate": 0.2, "priceSet": { "shopMoney": { "amount": "10.00" } } }
+            ],
+            "lineItems": {
+              "edges": [
+                {
+                  "node": {
+                    "id": "gid://shopify/LineItem/61001",
+                    "title": "Organic Cotton T-Shirt",
+                    "name": "Organic Cotton T-Shirt - Black / M",
+                    "sku": "TEE-BLK-M",
+                    "quantity": 2,
+                    "variant": { "id": "gid://shopify/ProductVariant/91001" },
+                    "originalUnitPriceSet": { "shopMoney": { "amount": "249.00" } },
+                    "taxLines": [
+                      { "title": "VAT", "rate": 0.14, "priceSet": { "shopMoney": { "amount": "50.00" } } }
+                    ]
+                  }
+                },
+                {
+                  "node": {
+                    "id": "gid://shopify/LineItem/61002",
+                    "title": "Enamel Mug",
+                    "name": "Enamel Mug",
+                    "sku": null,
+                    "quantity": 1,
+                    "variant": { "id": "gid://shopify/ProductVariant/92001" },
+                    "originalUnitPriceSet": { "shopMoney": { "amount": "199.00" } },
+                    "taxLines": []
+                  }
+                }
+              ]
+            },
+            "shippingLines": {
+              "edges": [
+                {
+                  "node": {
+                    "title": "Standard delivery",
+                    "originalPriceSet": { "shopMoney": { "amount": "50.00" } }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "data": {
+    "name": "STE-0001",
+    "doctype": "Stock Entry",
+    "stock_entry_type": "Material Receipt",
+    "docstatus": 0
+  }
+}

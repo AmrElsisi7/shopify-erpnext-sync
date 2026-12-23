@@ -1,0 +1,62 @@
+{
+  "data": {
+    "products": {
+      "pageInfo": { "hasNextPage": true, "endCursor": "eyJsYXN0X2lkIjo4MTAwfQ" },
+      "edges": [
+        {
+          "node": {
+            "id": "gid://shopify/Product/8100",
+            "title": "Classic Tee",
+            "handle": "classic-tee",
+            "productType": "Apparel",
+            "vendor": "Cairo Threads",
+            "status": "ACTIVE",
+            "descriptionHtml": "<p>Heavyweight cotton tee.</p>",
+            "tags": ["tee", "cotton"],
+            "updatedAt": "2026-12-10T09:00:00+02:00",
+            "options": [
+              { "name": "Color", "values": ["Black", "White"] },
+              { "name": "Size", "values": ["M", "L"] }
+            ],
+            "variants": {
+              "edges": [
+                {
+                  "node": {
+                    "id": "gid://shopify/ProductVariant/91001",
+                    "sku": "TEE-BLK-M",
+                    "title": "Black / M",
+                    "price": "199.00",
+                    "barcode": "8900000000011",
+                    "inventoryQuantity": 12,
+                    "weight": 0.25,
+                    "weightUnit": "KILOGRAMS",
+                    "selectedOptions": [
+                      { "name": "Color", "value": "Black" },
+                      { "name": "Size", "value": "M" }
+                    ]
+                  }
+                },
+                {
+                  "node": {
+                    "id": "gid://shopify/ProductVariant/91003",
+                    "sku": null,
+                    "title": "White / M",
+                    "price": "209.00",
+                    "barcode": null,
+                    "inventoryQuantity": 0,
+                    "weight": 250,
+                    "weightUnit": "GRAMS",
+                    "selectedOptions": [
+                      { "name": "Color", "value": "White" },
+                      { "name": "Size", "value": "M" }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

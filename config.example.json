@@ -2,6 +2,7 @@
   "shopify_shop": "your-store",
   "shopify_token": "shpat_replace_me",
   "shopify_api_version": "2024-10",
+  "shopify_api": "rest",
   "erpnext_url": "https://erp.example.com",
   "erpnext_token": "replace_me",
   "erpnext_company": "Your Company",
@@ -11,6 +12,10 @@
   "erpnext_territory": "All Territories",
   "erpnext_set_brand": false,
   "erpnext_use_product_type": false,
+  "erpnext_flat_items": false,
+  "erpnext_stock_warehouse": "Stores",
+  "erpnext_tax_account": "",
+  "erpnext_tax_accounts": {},
   "state_file": "sync-state.json",
   "request_timeout": 30,
   "dry_run": false

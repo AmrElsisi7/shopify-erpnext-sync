@@ -1,0 +1,40 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Interpreter
+        run: python3 --version
+
+      - name: Unit tests (offline, standard library only)
+        run: python3 -m unittest discover -s tests -v
+
+      - name: The offline demo still runs
+        run: |
+          python3 examples/offline_demo.py products
+          python3 examples/offline_demo.py variants
+          python3 examples/offline_demo.py orders --shipping-item SHIPPING
+          python3 examples/offline_demo.py orders --tax-account "VAT - NC"

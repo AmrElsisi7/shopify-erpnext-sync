@@ -1,0 +1,27 @@
+{
+  "products": [
+    {
+      "id": 8002,
+      "title": "Stainless Steel Bottle",
+      "handle": "stainless-steel-bottle",
+      "product_type": "",
+      "vendor": "Nile Goods",
+      "status": "draft",
+      "body_html": "<strong>1L</strong> insulated bottle.",
+      "tags": "",
+      "updated_at": "2026-12-02T08:00:00+02:00",
+      "variants": [
+        {
+          "id": 90021,
+          "sku": "",
+          "title": "Default Title",
+          "price": "399.00",
+          "barcode": "",
+          "weight": 24,
+          "weight_unit": "oz",
+          "inventory_quantity": 0
+        }
+      ]
+    }
+  ]
+}

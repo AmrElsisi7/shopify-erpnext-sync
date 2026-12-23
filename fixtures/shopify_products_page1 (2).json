@@ -1,0 +1,27 @@
+{
+  "products": [
+    {
+      "id": 8001,
+      "title": "Organic Cotton T-Shirt",
+      "handle": "organic-cotton-t-shirt",
+      "product_type": "Apparel",
+      "vendor": "Cairo Threads",
+      "status": "active",
+      "body_html": "<p>Soft 180gsm cotton tee.</p>",
+      "tags": "cotton, t-shirt",
+      "updated_at": "2026-11-28T10:15:00+02:00",
+      "variants": [
+        {
+          "id": 90011,
+          "sku": "TSHIRT-BLK-M",
+          "title": "Black / M",
+          "price": "249.00",
+          "barcode": "8901234567890",
+          "weight": 0.2,
+          "weight_unit": "kg",
+          "inventory_quantity": 12
+        }
+      ]
+    }
+  ]
+}

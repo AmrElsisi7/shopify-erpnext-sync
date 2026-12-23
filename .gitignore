@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Tool output and local settings
+sync-state.json
+sync-state.json.tmp
+config.json
+*.log
+
+# Editors and OS files
+.DS_Store
+.idea/
+.vscode/

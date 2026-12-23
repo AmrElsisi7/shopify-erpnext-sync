@@ -1,0 +1,17 @@
+{
+  "shopify_shop": "your-store",
+  "shopify_token": "shpat_replace_me",
+  "shopify_api_version": "2024-10",
+  "erpnext_url": "https://erp.example.com",
+  "erpnext_token": "replace_me",
+  "erpnext_company": "Your Company",
+  "erpnext_item_group": "Products",
+  "erpnext_shipping_item": "",
+  "erpnext_customer_group": "All Customer Groups",
+  "erpnext_territory": "All Territories",
+  "erpnext_set_brand": false,
+  "erpnext_use_product_type": false,
+  "state_file": "sync-state.json",
+  "request_timeout": 30,
+  "dry_run": false
+}
